@@ -1,0 +1,30 @@
+name: tasbihku
+description: "Aplikasi Tasbih Digital + Arah Kiblat (Proyek Individu Mobile Programming)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- Akses Data (TM-14) ---
+  supabase_flutter: ^2.8.0
+
+  # --- Fitur Arah Kiblat (otodidak) ---
+  flutter_qiblah: ^3.2.0
+  geolocator: ^14.0.3
+
+  # --- Penyimpanan lokal (fallback + pengaturan) ---
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
